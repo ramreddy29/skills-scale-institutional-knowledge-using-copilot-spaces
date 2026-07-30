@@ -1,0 +1,1 @@
+Adds docs/README.md — a single entry point to OctoAcme's project management process documents. Includes a short overview of our lifecycle and direct links to each process doc in docs/. Links this PR to issue #2 and requests review from @ramreddy29.
